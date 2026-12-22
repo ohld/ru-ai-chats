@@ -1,0 +1,28 @@
+{
+  "activity_checked": "2026-12-22",
+  "sections": [
+    {"title": "Чаты про Claude Code и Codex", "chats": [
+      {"u": "ohld_chat", "name": "Dan Okhlopkov - чат", "about": "Claude Code, Codex, MCP, скиллы, лимиты и баны. На вопросы по истории чата отвечает бот @fiztehbot. Это мой чат", "activity": "десятки", "request": true},
+      {"u": "claudecodeteam", "name": "Claude Code Vibecode Community", "about": "Claude Code, Codex, OpenCode", "activity": "до 20"},
+      {"u": "aostrikov_agents_chat", "name": "Дизраптим Дарио чат", "about": "Болталка канала про ИИ-агентов @aostrikov_ai_agents", "activity": "сотни"},
+      {"u": "privatekey_ai_chat", "name": "PrivateKey AI Chat", "about": "Маленький чат канала @privatekey_ai про Claude Code и вайбкодинг", "activity": "десятки"}
+    ]},
+    {"title": "Чаты про вайбкодинг", "chats": [
+      {"u": "vibecoding_community", "name": "Вайбкодинг комьюнити", "about": "Большой чат вайбкодеров", "activity": "сотни"},
+      {"u": "vibecod3rs", "name": "вайбкодеры", "about": "Строят продукты с ИИ и делятся опытом. Про VPN, оплату из РФ и обход банов там не говорят", "activity": "сотни", "request": true},
+      {"u": "vibe_coding_community", "name": "Vibe Coding Community", "about": "Разработчики и стартаперы: практики и кейсы вайбкодинга", "activity": "до 20", "request": true},
+      {"u": "VibecodersChat", "name": "Вайбкодерский чат", "about": "Чат канала @ValidatedVibe", "activity": "десятки"}
+    ]},
+    {"title": "Чаты про ИИ-агентов, LLM и автоматизацию", "chats": [
+      {"u": "llm_driven_products", "name": "Чат канала LLM под капотом", "about": "Разработка продуктов на LLM: технологии и кейсы. Чтобы писать, нужно пройти бота @llm_under_hood_bot", "activity": "десятки"},
+      {"u": "neuraldeepchat", "name": "Чат Ковальский и конченные лимиты", "about": "Чат канала @neuraldeep", "activity": "сотни"},
+      {"u": "openclaw_lab_community", "name": "Agents Lab Community", "about": "Энтузиасты и практики ИИ-агентов", "activity": "десятки"},
+      {"u": "LLMCrew_chat", "name": "LLM Crew - General", "about": "Локальные и облачные LLM, сборки с GPU, модели в IDE", "activity": "десятки"},
+      {"u": "n8n_community", "name": "n8n Чат & Сообщество", "about": "Автоматизация на n8n", "activity": "десятки"},
+      {"u": "ai_community_dev", "name": "AI Community, технический чат", "about": "Помощь с техническими вопросами: вайбкодинг, ИИ-агенты, LLM", "activity": "до 20"}
+    ]},
+    {"title": "Где показать свой проект и получить отзывы", "chats": [
+      {"u": "productradar_chat", "name": "Чат Радара", "about": "Чат площадки Product Radar, где запускают новые продукты", "activity": "сотни", "request": true}
+    ]}
+  ]
+}
